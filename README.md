@@ -1,4 +1,8 @@
-# Swarm Divide
+<div align="center">
+
+# 🐝 Swarm Divide
+
+**Duas colônias de boids idênticas, lado a lado — uma em Rust/WebAssembly, a outra em JavaScript puro — competindo ao vivo sob a mesma carga**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat&logo=webassembly&logoColor=white)
@@ -7,6 +11,8 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ![Demo do Swarm Divide — duas colônias de criaturas luminosas, uma em Rust/Wasm e outra em JavaScript](./docs/demo.gif)
+
+</div>
 
 Duas colônias idênticas de criaturas luminosas, lado a lado. Uma roda em
 **Rust compilado para WebAssembly**, a outra em **JavaScript puro**. As
