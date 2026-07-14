@@ -1,0 +1,137 @@
+.welcome {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: welcome-fade-in 0.35s ease both;
+}
+
+.welcome.leaving {
+  animation: welcome-fade-out 0.32s ease both;
+}
+
+.welcome-card {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  padding: 48px 40px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #0a0f0c;
+  box-shadow: 0 0 40px rgba(125, 255, 176, 0.12);
+  animation: welcome-card-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.welcome.leaving .welcome-card {
+  animation: welcome-card-out 0.3s ease both;
+}
+
+@keyframes welcome-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes welcome-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes welcome-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes welcome-card-out {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+}
+
+.welcome-eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.welcome-card h1 {
+  font-size: 52px;
+  line-height: 1;
+  text-shadow: 0 0 22px rgba(125, 255, 176, 0.6);
+}
+
+.welcome-text {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.welcome-list {
+  text-align: left;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.welcome-list li::marker {
+  color: var(--phosphor);
+}
+
+.welcome-button {
+  margin-top: 8px;
+  padding: 14px 36px;
+  font: 700 16px var(--mono);
+  letter-spacing: 0.05em;
+  color: #02120a;
+  background: var(--phosphor);
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(125, 255, 176, 0.5);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.welcome-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 28px rgba(125, 255, 176, 0.7);
+}
+
+.welcome-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 720px) {
+  .welcome-card {
+    padding: 32px 24px;
+  }
+
+  .welcome-card h1 {
+    font-size: 38px;
+  }
+}

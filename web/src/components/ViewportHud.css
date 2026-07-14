@@ -1,0 +1,110 @@
+.viewport-hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.vh-corner {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border-color: var(--text-dim);
+  border-style: solid;
+  opacity: 0.5;
+}
+
+.vh-corner.tl {
+  top: 14px;
+  left: 14px;
+  border-width: 2px 0 0 2px;
+}
+
+.vh-corner.tr {
+  top: 14px;
+  right: 14px;
+  border-width: 2px 2px 0 0;
+}
+
+.vh-corner.bl {
+  bottom: 14px;
+  left: 14px;
+  border-width: 0 0 2px 2px;
+}
+
+.vh-corner.br {
+  bottom: 14px;
+  right: 14px;
+  border-width: 0 2px 2px 0;
+}
+
+.vh-item {
+  position: fixed;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+
+.top-left {
+  top: 20px;
+  left: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--phosphor);
+  font-weight: 700;
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--phosphor);
+  box-shadow: 0 0 8px var(--phosphor);
+  animation: vh-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes vh-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+
+.top-right {
+  top: 20px;
+  right: 34px;
+}
+
+.bottom-left {
+  bottom: 20px;
+  left: 34px;
+}
+
+.stamp {
+  bottom: 20px;
+  right: 34px;
+}
+
+.side-label {
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: left center;
+  white-space: nowrap;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .side-label {
+    display: none;
+  }
+}

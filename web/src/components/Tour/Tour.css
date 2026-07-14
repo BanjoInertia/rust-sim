@@ -1,0 +1,84 @@
+.tour-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.tour-highlight {
+  position: fixed;
+  border: 2px solid var(--phosphor);
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 2000px rgba(2, 4, 2, 0.7),
+    0 0 20px rgba(125, 255, 176, 0.6);
+  transition: top 0.25s ease, left 0.25s ease, width 0.25s ease, height 0.25s ease;
+}
+
+.tour-card {
+  position: fixed;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+  background: #0a0f0c;
+  border: 1px solid var(--phosphor);
+  border-radius: 4px;
+  box-shadow: 0 0 30px rgba(125, 255, 176, 0.25);
+  transition: top 0.25s ease, left 0.25s ease;
+}
+
+.tour-step-count {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.tour-title {
+  font-size: 16px;
+  color: var(--text-h);
+}
+
+.tour-text {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.tour-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.tour-skip {
+  font: 700 12px var(--mono);
+  letter-spacing: 0.03em;
+  color: var(--text-dim);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.tour-skip:hover {
+  color: var(--text);
+}
+
+.tour-next {
+  font: 700 13px var(--mono);
+  letter-spacing: 0.03em;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 3px;
+  background: var(--phosphor);
+  color: #02120a;
+  cursor: pointer;
+  box-shadow: 0 0 14px rgba(125, 255, 176, 0.5);
+}
+
+.tour-next:hover {
+  box-shadow: 0 0 20px rgba(125, 255, 176, 0.7);
+}

@@ -1,0 +1,14 @@
+# Rust
+/rust-sim/target/
+
+# Node / web
+/web/node_modules/
+/web/dist/
+/web/src/wasm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notas locais do Claude Code (não faz parte do projeto público)
+/CLAUDE.md

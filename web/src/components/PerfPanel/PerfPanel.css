@@ -1,0 +1,31 @@
+.perf-panel {
+  width: 100%;
+  height: 100%;
+}
+
+.perf-panel .recharts-cartesian-axis-tick text {
+  fill: var(--text-dim);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.perf-panel .recharts-cartesian-grid line {
+  stroke: var(--border);
+}
+
+.perf-tooltip {
+  background: var(--bg-elevated-2);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 6px 10px;
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.perf-tooltip .wasm-line {
+  color: var(--phosphor);
+}
+
+.perf-tooltip .js-line {
+  color: var(--amber);
+}
